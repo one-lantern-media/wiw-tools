@@ -50,6 +50,11 @@ font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;containe
 .wiw-m{margin:6px 0 0;font-size:.95rem;line-height:1.45}
 .wiw-m q{font-family:"Martian Mono",ui-monospace,Menlo,monospace;font-size:.82rem}
 .wiw .wdc-r .wdc-links{margin-top:6px}
+.wiw-rest{margin-top:10px}
+.wiw-rest[hidden]{display:none}
+.wiw-more{display:block;width:100%;min-height:44px;margin:10px 0 0;padding:8px 16px;border:2px solid var(--arc);border-radius:6px;background:#fff;color:var(--arc);font:inherit;font-weight:700;cursor:pointer}
+.wiw-more:hover{background:var(--plate)}
+.wiw-more:focus-visible{outline:2px solid var(--arc);outline-offset:3px}
 .wiw-none{margin:0;padding-left:1.2em;columns:1;line-height:1.3}
 .wiw-none a{display:inline-flex;align-items:center;min-height:44px;color:var(--arc)}
 @container (min-width:900px){.wiw-none{columns:3;column-gap:32px}.wiw-none li{break-inside:avoid}}
